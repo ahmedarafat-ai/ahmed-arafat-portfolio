@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ford GoBike &middot; Ahmed Arafat Mamdouh</title>
+  <meta name="description" content="183,412 trips through the San Francisco Bay Area, cleaned and interrogated until the behaviour made sense." />
+  <meta name="theme-color" content="#efe9df" />
+  <meta property="og:title" content="Ford GoBike &middot; Ahmed Arafat Mamdouh" />
+  <meta property="og:description" content="183,412 trips through the San Francisco Bay Area, cleaned and interrogated until the behaviour made sense." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23efe9df'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='16' fill='%231a1613' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400&family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Instrument+Sans:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ahmed Arafat Mamdouh",
+    "url": "https://ahmedarafat-ai.github.io/ahmed-arafat-portfolio/",
+    "jobTitle": "Computer science student",
+    "email": "mailto:a.arafat.cs@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "Beni Suef", "addressCountry": "EG" },
+    "sameAs": [
+      "https://github.com/ahmedarafat-ai",
+      "https://www.linkedin.com/in/ahmed-arafat-mamdouh"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="index.html"><span class="mono">AA</span> Ahmed Arafat Mamdouh</a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="index.html">Home</a>
+      <a href="projects.html" aria-current="page">Projects</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <a class="nav-cta" href="https://github.com/ahmedarafat-ai" target="_blank" rel="noreferrer">GitHub &#8599;</a>
+  </header>
+  <main>
+    <article class="detail">
+      <a class="back" href="projects.html">&larr; All projects</a>
+      <p class="kicker">2026 &middot; Data analysis</p>
+      <h1>Ford GoBike</h1>
+      <p class="standfirst">183,412 trips through the San Francisco Bay Area, cleaned and interrogated until the behaviour made sense.</p>
+      <div class="cover" data-art="3" aria-hidden="true"><span class="big">03</span></div>
+      <dl class="meta">
+      <div><dt class="meta-key">Role</dt><dd>Analysis and write-up</dd></div>
+      <div><dt class="meta-key">Stack</dt><dd>Python, Pandas, NumPy, Matplotlib, Seaborn</dd></div>
+      <div><dt class="meta-key">Status</dt><dd>Notebook</dd></div>
+      <div><dt class="meta-key">Year</dt><dd>2026</dd></div>
+      </dl>
+      <div class="body">
+      <section>
+        <h2>The problem</h2>
+        <p>The dataset looks tidy until you open it. Station names are missing, birth years are missing, and the duration column hides trips that never happened next to trips that lasted a day.</p>
+      </section>
+      <section>
+        <h2>What I did</h2>
+        <ul>
+          <li>Cleaned 183,412 rows across 16 original features: dropped impossible durations, filled or flagged missing station and rider fields, and fixed the types on timestamps and categories.</li>
+          <li>Engineered two features the analysis needed: rider age from birth year, and trip length in minutes and hours.</li>
+          <li>Worked through it in order: univariate, then bivariate, then multivariate. Subscriber against customer, hour of day, weekday against weekend, age bands, gender.</li>
+          <li>Found that registered subscribers take most trips and ride in commute hours, that casual customers ride for longer, and that active riders cluster between 20 and 40.</li>
+        </ul>
+      </section>
+      <section>
+        <h2>How it works</h2>
+        <p>One notebook, top to bottom: load, clean, engineer, then chart. Every chart in the write-up is generated from the cleaned frame, so the numbers in the text and the numbers in the plots cannot drift apart.</p>
+      </section>
+      <section>
+        <h2>What I took from it</h2>
+        <p>A chart that shows a difference is not an explanation. Most of the work was asking why the two groups behave differently, then checking whether the data could actually support that answer.</p>
+      </section>
+      </div>
+    <div class="end">
+      <a class="btn" href="https://github.com/ahmedarafat-ai/ford-gobike-data-analysis" target="_blank" rel="noreferrer">View the code on GitHub &#8599;</a>
+    </div>
+      <nav class="pager" aria-label="More projects">
+        <a href="project-baseera.html">&larr; Baseera</a>
+        <a class="next" href="project-depi.html">DEPI AI Track &rarr;</a>
+      </nav>
+    </article>
+  </main>
+
+  <footer>
+    <span>&copy; 2026 Ahmed Arafat Mamdouh</span>
+    <span>Hand-coded &middot; HTML &amp; CSS</span>
+    <a href="https://github.com/ahmedarafat-ai" target="_blank" rel="noreferrer">GitHub &#8599;</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

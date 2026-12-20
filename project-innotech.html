@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>InnoTech AI Backend &middot; Ahmed Arafat Mamdouh</title>
+  <meta name="description" content="The server behind a chest X-ray assistant. It answers questions from medical reports, keeps the heavy vision models off the deployed instance, and stays up on a small container." />
+  <meta name="theme-color" content="#efe9df" />
+  <meta property="og:title" content="InnoTech AI Backend &middot; Ahmed Arafat Mamdouh" />
+  <meta property="og:description" content="The server behind a chest X-ray assistant. It answers questions from medical reports, keeps the heavy vision models off the deployed instance, and stays up on a small container." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23efe9df'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='16' fill='%231a1613' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400&family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Instrument+Sans:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ahmed Arafat Mamdouh",
+    "url": "https://ahmedarafat-ai.github.io/ahmed-arafat-portfolio/",
+    "jobTitle": "Computer science student",
+    "email": "mailto:a.arafat.cs@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "Beni Suef", "addressCountry": "EG" },
+    "sameAs": [
+      "https://github.com/ahmedarafat-ai",
+      "https://www.linkedin.com/in/ahmed-arafat-mamdouh"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="index.html"><span class="mono">AA</span> Ahmed Arafat Mamdouh</a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="index.html">Home</a>
+      <a href="projects.html" aria-current="page">Projects</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <a class="nav-cta" href="https://github.com/ahmedarafat-ai" target="_blank" rel="noreferrer">GitHub &#8599;</a>
+  </header>
+  <main>
+    <article class="detail">
+      <a class="back" href="projects.html">&larr; All projects</a>
+      <p class="kicker">2026 &middot; Graduation project</p>
+      <h1>InnoTech AI Backend</h1>
+      <p class="standfirst">The server behind a chest X-ray assistant. It answers questions from medical reports, keeps the heavy vision models off the deployed instance, and stays up on a small container.</p>
+      <div class="cover" data-art="1" aria-hidden="true"><span class="big">01</span></div>
+      <dl class="meta">
+      <div><dt class="meta-key">Role</dt><dd>Backend and segmentation, AI lead on the project</dd></div>
+      <div><dt class="meta-key">Stack</dt><dd>FastAPI, PyTorch, FAISS, Groq, Railway</dd></div>
+      <div><dt class="meta-key">Status</dt><dd>Deployed on Railway</dd></div>
+      <div><dt class="meta-key">Year</dt><dd>2026</dd></div>
+      </dl>
+      <div class="body">
+      <section>
+        <h2>The problem</h2>
+        <p>A doctor or a student uploads a frontal chest X-ray and expects three things back: what the model sees, where it looked, and an answer to a follow-up question. Doing that in a notebook is easy. Doing it as a service that survives a free container is a different job.</p>
+      </section>
+      <section>
+        <h2>What I built</h2>
+        <ul>
+          <li>A FastAPI service with login routes, a <code>/predict</code> route that takes an upload, a <code>/chat</code> route for questions, and a route for conversation history.</li>
+          <li>An optional API key and a per-IP rate limit of 30 requests a minute, written by hand so it needs no extra package.</li>
+          <li>A retrieval layer: a FAISS index over report text, loaded at startup when the folder is present, with an OpenAI-compatible client pointed at Groq for the answer.</li>
+          <li>My part of the model work: lung segmentation with pretrained PSPNet from torchxrayvision, since the Indiana dataset ships no masks to train on.</li>
+        </ul>
+      </section>
+      <section>
+        <h2>How it works</h2>
+        <p>The first version loaded PyTorch and torchxrayvision into the same container as the API. Railway&rsquo;s memory limit killed it, so I split the system in two. Image analysis stays on a GPU runtime, and the deployed API forwards uploads there through a single environment variable. The service that faces users is small, and the part that needs a GPU is allowed to live somewhere else.</p>
+      </section>
+      <section>
+        <h2>What I took from it</h2>
+        <p>Where a model runs is a design decision, not an afterthought. Cutting the service in two made setup slower and made it much harder to kill by accident.</p>
+      </section>
+      </div>
+    <div class="end">
+      <a class="btn" href="https://github.com/ahmedarafat-ai/innotech-ai-backend" target="_blank" rel="noreferrer">View the code on GitHub &#8599;</a>
+    </div>
+      <nav class="pager" aria-label="More projects">
+        <a href="projects.html">&larr; All projects</a>
+        <a class="next" href="project-baseera.html">Baseera &rarr;</a>
+      </nav>
+    </article>
+  </main>
+
+  <footer>
+    <span>&copy; 2026 Ahmed Arafat Mamdouh</span>
+    <span>Hand-coded &middot; HTML &amp; CSS</span>
+    <a href="https://github.com/ahmedarafat-ai" target="_blank" rel="noreferrer">GitHub &#8599;</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -3,84 +3,180 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#07090d" />
-  <meta name="description" content="Ahmed Arafat — AI & Machine Learning portfolio." />
-  <title>Ahmed Arafat | AI & Machine Learning</title>
+  <title>Ahmed Arafat Mamdouh &middot; AI &amp; Machine Learning</title>
+  <meta name="description" content="Ahmed Arafat Mamdouh, final-year computer science student in Beni Suef, Egypt. Computer vision, retrieval systems, and the backends that carry them to a screen." />
+  <meta name="theme-color" content="#efe9df" />
+  <meta property="og:title" content="Ahmed Arafat Mamdouh &middot; AI &amp; Machine Learning" />
+  <meta property="og:description" content="Ahmed Arafat Mamdouh, final-year computer science student in Beni Suef, Egypt. Computer vision, retrieval systems, and the backends that carry them to a screen." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23efe9df'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='16' fill='%231a1613' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400&family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Instrument+Sans:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ahmed Arafat Mamdouh",
+    "url": "https://ahmedarafat-ai.github.io/ahmed-arafat-portfolio/",
+    "jobTitle": "Computer science student",
+    "email": "mailto:a.arafat.cs@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "Beni Suef", "addressCountry": "EG" },
+    "sameAs": [
+      "https://github.com/ahmedarafat-ai",
+      "https://www.linkedin.com/in/ahmed-arafat-mamdouh"
+    ]
+  }
+  </script>
 </head>
 <body>
-  <nav class="nav">
-    <a class="brand" href="#top">AA<span>.</span></a>
-    <div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#journey">Journey</a></div>
-    <a class="nav-github" href="https://github.com/ahmedarafat-ai" target="_blank" rel="noreferrer">GitHub ↗</a>
-  </nav>
+  <header class="nav">
+    <a class="brand" href="index.html"><span class="mono">AA</span> Ahmed Arafat Mamdouh</a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="projects.html">Projects</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <a class="nav-cta" href="https://github.com/ahmedarafat-ai" target="_blank" rel="noreferrer">GitHub &#8599;</a>
+  </header>
+  <main>
+    <div class="wrap">
+      <section class="hero">
+        <p class="kicker">Portfolio</p>
+        <h1>Ahmed<br /><em>Arafat</em></h1>
+        <div class="hero-foot">
+          <p class="standfirst">I build AI systems: computer vision, retrieval, and the backends that carry them to a screen.</p>
+          <p class="where">Final year, Computer Science<br />Nahda University, Beni Suef</p>
+        </div>
+      </section>
+    </div>
 
-  <main id="top">
-    <section class="hero section">
-      <div class="hero-copy">
-        <p class="eyebrow">AI • MACHINE LEARNING • DATA SCIENCE</p>
-        <h1>Building intelligent<br><span>solutions</span> for real problems.</h1>
-        <p class="lead">I'm Ahmed Arafat, a Computer Science student focused on AI, Machine Learning and practical data-driven solutions.</p>
-        <div class="actions"><a class="btn primary" href="#projects">Explore my work ↓</a><a class="btn ghost" href="https://github.com/ahmedarafat-ai" target="_blank" rel="noreferrer">View GitHub ↗</a></div>
+    <div class="band" aria-hidden="true">
+      <div class="track">
+        <span>computer vision</span><span>&middot;</span><span>retrieval</span><span>&middot;</span>
+        <span>segmentation</span><span>&middot;</span><span>fastapi</span><span>&middot;</span>
+        <span>data analysis</span><span>&middot;</span><span>pytorch</span><span>&middot;</span>
+        <span>computer vision</span><span>&middot;</span><span>retrieval</span><span>&middot;</span>
+        <span>segmentation</span><span>&middot;</span><span>fastapi</span><span>&middot;</span>
+        <span>data analysis</span><span>&middot;</span><span>pytorch</span><span>&middot;</span>
       </div>
-      <div class="code-card">
-        <div class="dots"><i></i><i></i><i></i><span>focus.py</span></div>
-        <pre><code><b>const</b> focus = {
-  ai: <em>true</em>,
-  learning: <em>true</em>,
-  building: <em>true</em>
-};</code></pre>
-        <div class="status"><span></span> open to opportunities</div>
-      </div>
-    </section>
+    </div>
 
-    <section id="about" class="section split">
-      <div><p class="eyebrow">01 / ABOUT</p><h2>Turning curiosity<br>into working projects.</h2></div>
-      <div class="text"><p>I'm a 4th-year Computer Science student at Nahda University, building my path in Artificial Intelligence and Machine Learning.</p><p>My work combines Python, data analysis, exploratory data analysis and machine learning foundations with a practical, project-first mindset.</p></div>
-    </section>
+    <div class="wrap">
+      <section class="section">
+        <div class="section-head">
+          <h2>Selected work</h2>
+          <p class="count">Three of them</p>
+        </div>
+        <ol class="rows">
+        <li>
+          <a class="row" href="project-innotech.html">
+            <span class="idx">01</span>
+            <div class="row-body">
+              <h3>InnoTech AI Backend</h3>
+              <p class="note">The FastAPI service behind a chest X-ray assistant.</p>
+              <p class="stack-line">FastAPI &middot; PyTorch &middot; FAISS &middot; Railway</p>
+            </div>
+            <span class="arr" aria-hidden="true">&#8599;</span>
+          </a>
+        </li>
+        <li>
+          <a class="row" href="project-baseera.html">
+            <span class="idx">02</span>
+            <div class="row-body">
+              <h3>Baseera <span class="ar" lang="ar" dir="rtl">بصيرة</span></h3>
+              <p class="note">An Arabic-first Quran app: read, listen, bookmark, quiz yourself, and ask.</p>
+              <p class="stack-line">Flask &middot; SQLite &middot; scikit-learn &middot; PWA</p>
+            </div>
+            <span class="arr" aria-hidden="true">&#8599;</span>
+          </a>
+        </li>
+        <li>
+          <a class="row" href="project-gobike.html">
+            <span class="idx">03</span>
+            <div class="row-body">
+              <h3>Ford GoBike</h3>
+              <p class="note">183,412 trips through the Bay Area, cleaned and interrogated.</p>
+              <p class="stack-line">Python &middot; Pandas &middot; NumPy &middot; Seaborn</p>
+            </div>
+            <span class="arr" aria-hidden="true">&#8599;</span>
+          </a>
+        </li>
+        </ol>
+        <p class="more"><a href="projects.html">All projects &#8594;</a></p>
+      </section>
 
-    <section id="skills" class="section">
-      <div class="section-head"><div><p class="eyebrow">02 / TOOLKIT</p><h2>What I work with.</h2></div><p>Technologies I use to turn data and ideas into practical solutions.</p></div>
-      <div class="skills">
-        <article><span>01</span><h3>Python</h3><p>Programming · OOP · Data</p></article>
-        <article><span>02</span><h3>Data Science</h3><p>Pandas · NumPy · EDA</p></article>
-        <article><span>03</span><h3>Visualization</h3><p>Matplotlib · Seaborn · Power BI</p></article>
-        <article><span>04</span><h3>Machine Learning</h3><p>ML fundamentals · Regression</p></article>
-        <article><span>05</span><h3>AI</h3><p>Deep Learning · NLP · Computer Vision</p></article>
-        <article><span>06</span><h3>Tools</h3><p>Jupyter · Git · GitHub · MLflow</p></article>
-      </div>
-    </section>
+      <section id="about" class="section split">
+        <div>
+          <p class="kicker">Ahmed Arafat Mamdouh</p>
+          <h2>Profile</h2>
+        </div>
+        <div class="prose">
+          <p class="drop">My final year of Computer Science is at the Faculty of Computers and Information, Nahda University in Beni Suef. I also lead the AI part of my graduation project: a chest X-ray assistant that classifies an image, shows where it looked, and answers questions drawn from medical reports.</p>
+          <p>Most of what I build starts with a dataset and ends with something a person can open. The model is only half of it. Auth, deployment, error handling and the screen in front of the user decide whether any of it gets used, so I try to own that whole path rather than stop at the notebook.</p>
+          <div class="courses">
+            <p class="courses-title">Courses</p>
+            <ul>
+              <li><span class="yr">2024</span><span class="what"><strong>NTI</strong> &mdash; AI and machine learning track</span></li>
+              <li><span class="yr">2025</span><span class="what"><strong>ITI</strong> &mdash; Python track, 60 hours, 25 January to 4 February</span></li>
+              <li><span class="yr">2026</span><span class="what"><strong>Digital Egypt Pioneers</strong> &mdash; AI track</span></li>
+            </ul>
+          </div>
+          <p class="courses-title" style="margin-top: 26px;">Details</p>
+          <dl class="specs">
+            <div><dt>Based in</dt><dd>Beni Suef, Egypt</dd></div>
+            <div><dt>Studying</dt><dd>B.Sc. Computer Science, Faculty of Computers and Information, Nahda University &mdash; final year</dd></div>
+            <div><dt>Focus</dt><dd>Computer vision, retrieval, backends</dd></div>
+            <div><dt>Now</dt><dd>Graduation project, AI lead</dd></div>
+          </dl>
+        </div>
+      </section>
 
-    <section id="projects" class="section">
-      <div class="section-head"><div><p class="eyebrow">03 / SELECTED WORK</p><h2>Projects that show the process.</h2></div><p>Real coursework and practical projects, organized around what I can actually build.</p></div>
-      <div class="projects">
-        <a class="project featured" href="https://github.com/ahmedarafat-ai/ford-gobike-data-analysis" target="_blank" rel="noreferrer">
-          <div class="project-top"><span>01</span><span>↗</span></div><div><div class="tag">DATA ANALYSIS</div><h3>Ford GoBike</h3><p>Exploratory analysis of ~183K trips: cleaning, missing values, feature engineering, demographics and rider behavior.</p></div><div class="chips"><b>Python</b><b>Pandas</b><b>NumPy</b><b>EDA</b></div>
-        </a>
-        <a class="project" href="https://github.com/ahmedarafat-ai/DEPI-BS-s2s1-AI" target="_blank" rel="noreferrer">
-          <div class="project-top"><span>02</span><span>↗</span></div><div><div class="tag">PYTHON / OOP</div><h3>Student Management System</h3><p>A Python system for students, courses, enrollment, grades, searching and system management, with unit tests.</p></div><div class="chips"><b>Python</b><b>OOP</b><b>Unit Testing</b></div>
-        </a>
-        <a class="project" href="https://github.com/ahmedarafat-ai/DEPI-BS-s2s1-AI" target="_blank" rel="noreferrer">
-          <div class="project-top"><span>03</span><span>↗</span></div><div><div class="tag">AI / DATA SCIENCE</div><h3>DEPI Practice & Assignments</h3><p>Hands-on work covering Python, NumPy, Pandas, preprocessing, visualization, machine learning and assignments.</p></div><div class="chips"><b>Python</b><b>ML</b><b>Pandas</b></div>
-        </a>
-      </div>
-    </section>
+      <section id="toolkit" class="section">
+        <div class="section-head">
+          <h2>Toolkit</h2>
+          <p class="count">What I reach for</p>
+        </div>
+        <div class="kit">
+          <article>
+            <h3>AI &amp; ML</h3>
+            <p>PyTorch &middot; scikit-learn &middot; CNNs &middot; Grad-CAM &middot; segmentation &middot; RAG with FAISS</p>
+          </article>
+          <article>
+            <h3>Backend</h3>
+            <p>FastAPI &middot; Flask &middot; REST &middot; SQLite &middot; auth and sessions &middot; Railway</p>
+          </article>
+          <article>
+            <h3>Data</h3>
+            <p>Pandas &middot; NumPy &middot; preprocessing &middot; EDA &middot; Matplotlib &middot; Seaborn</p>
+          </article>
+          <article>
+            <h3>Everyday</h3>
+            <p>Python &middot; JavaScript &middot; HTML and CSS &middot; Git &middot; Jupyter &middot; VS Code</p>
+          </article>
+        </div>
+      </section>
 
-    <section id="journey" class="section split journey">
-      <div><p class="eyebrow">04 / JOURNEY</p><h2>Learning by<br>building.</h2></div>
-      <div class="timeline">
-        <div><span>2027</span><h3>Computer Science — Nahda University</h3><p>Final year · AI & Machine Learning focus</p></div>
-        <div><span>2026</span><h3>DEPI — AI & Data Science</h3><p>Microsoft Machine Learning Engineer track</p></div>
-        <div><span>2024</span><h3>NTI / ITIDA — AI & Freelancing</h3><p>120-hour professional training</p></div>
-      </div>
-    </section>
-
-    <section class="section cta"><p class="eyebrow">LET'S BUILD</p><h2>Have a problem<br>worth solving?</h2><p>I'm open to practical AI, data and Python projects.</p><a class="btn primary" href="https://github.com/ahmedarafat-ai" target="_blank" rel="noreferrer">Connect on GitHub ↗</a></section>
+      <section id="contact" class="contact">
+        <p class="kicker">Contact</p>
+        <h2>Let&rsquo;s build something<br /><em>worth shipping.</em></h2>
+        <p class="lede">Open to AI and machine learning internships, and to work where the model has to survive real users.</p>
+        <div class="actions">
+          <a class="btn" href="mailto:a.arafat.cs@gmail.com">a.arafat.cs@gmail.com</a>
+          <a class="btn line" href="https://github.com/ahmedarafat-ai" target="_blank" rel="noreferrer">GitHub &#8599;</a>
+          <a class="btn line" href="https://www.linkedin.com/in/ahmed-arafat-mamdouh" target="_blank" rel="noreferrer">LinkedIn &#8599;</a>
+        </div>
+      </section>
+    </div>
   </main>
 
-  <footer><span>© 2026 Ahmed Arafat</span><span>AI & Machine Learning · Computer Science</span><a href="https://github.com/ahmedarafat-ai" target="_blank" rel="noreferrer">GitHub ↗</a></footer>
+  <footer>
+    <span>&copy; 2026 Ahmed Arafat Mamdouh</span>
+    <span>Hand-coded &middot; HTML &amp; CSS</span>
+    <a href="https://github.com/ahmedarafat-ai" target="_blank" rel="noreferrer">GitHub &#8599;</a>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>

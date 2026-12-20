@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Evacuation Routing &middot; Ahmed Arafat Mamdouh</title>
+  <meta name="description" content="Find the way out of a building on fire using only uninformed search, and be able to show every step the search considered." />
+  <meta name="theme-color" content="#efe9df" />
+  <meta property="og:title" content="Evacuation Routing &middot; Ahmed Arafat Mamdouh" />
+  <meta property="og:description" content="Find the way out of a building on fire using only uninformed search, and be able to show every step the search considered." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23efe9df'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='16' fill='%231a1613' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400&family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Instrument+Sans:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ahmed Arafat Mamdouh",
+    "url": "https://ahmedarafat-ai.github.io/ahmed-arafat-portfolio/",
+    "jobTitle": "Computer science student",
+    "email": "mailto:a.arafat.cs@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "Beni Suef", "addressCountry": "EG" },
+    "sameAs": [
+      "https://github.com/ahmedarafat-ai",
+      "https://www.linkedin.com/in/ahmed-arafat-mamdouh"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="index.html"><span class="mono">AA</span> Ahmed Arafat Mamdouh</a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="index.html">Home</a>
+      <a href="projects.html" aria-current="page">Projects</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <a class="nav-cta" href="https://github.com/ahmedarafat-ai" target="_blank" rel="noreferrer">GitHub &#8599;</a>
+  </header>
+  <main>
+    <article class="detail">
+      <a class="back" href="projects.html">&larr; All projects</a>
+      <p class="kicker">2026 &middot; Course project</p>
+      <h1>Evacuation Routing</h1>
+      <p class="standfirst">Find the way out of a building on fire using only uninformed search, and be able to show every step the search considered.</p>
+      <div class="cover" data-art="5" aria-hidden="true"><span class="big">05</span></div>
+      <dl class="meta">
+      <div><dt class="meta-key">Role</dt><dd>Design and implementation, with a teammate</dd></div>
+      <div><dt class="meta-key">Stack</dt><dd>Python, BFS, DFS, DLS, IDS, UCS</dd></div>
+      <div><dt class="meta-key">Status</dt><dd>Submitted for IT412, no public repo</dd></div>
+      <div><dt class="meta-key">Year</dt><dd>2026</dd></div>
+      </dl>
+      <div class="body">
+      <section>
+        <h2>The problem</h2>
+        <p>The IT412 brief asked for a search problem solved with uninformed strategies, a trace of the frontier, and a comparison between them. A building laid out as a grid, with one start and several exits, is the smallest honest version of the real thing.</p>
+      </section>
+      <section>
+        <h2>What I built</h2>
+        <ul>
+          <li>A single file, <code>evacuation_search.py</code>, with a plain-text map format for walls, the start cell and the exits.</li>
+          <li>Five strategies: breadth-first, depth-first, depth-limited, iterative deepening, and uniform-cost with step costs.</li>
+          <li>A trace mode that prints the frontier at every expansion, which is what makes a search defensible when someone asks why it chose that path.</li>
+          <li>A verification command for the maps, and a comparison across six of them, written up in a report and a short presentation.</li>
+        </ul>
+      </section>
+      <section>
+        <h2>How it works</h2>
+        <p>Every strategy shares the same map loader and the same goal test, so the only thing that changes between runs is the frontier: a queue, a stack, a depth limit, or a priority queue. The trace output is the comparison.</p>
+      </section>
+      <section>
+        <h2>What I took from it</h2>
+        <p>Uniform-cost and breadth-first look identical until the moves get different costs. Building the comparison table is what made that difference obvious to me, and it is the part I could explain in the discussion without notes.</p>
+      </section>
+      </div>
+    <div class="end">
+      <p>This was submitted as course work for IT412 and has no public repository. The code file and the written report are available on request.</p>
+      <a class="btn line" href="mailto:a.arafat.cs@gmail.com">Ask for it</a>
+    </div>
+      <nav class="pager" aria-label="More projects">
+        <a href="project-depi.html">&larr; DEPI AI Track</a>
+        <a class="next" href="projects.html">All projects &rarr;</a>
+      </nav>
+    </article>
+  </main>
+
+  <footer>
+    <span>&copy; 2026 Ahmed Arafat Mamdouh</span>
+    <span>Hand-coded &middot; HTML &amp; CSS</span>
+    <a href="https://github.com/ahmedarafat-ai" target="_blank" rel="noreferrer">GitHub &#8599;</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
